@@ -1,0 +1,4 @@
+Welcome to the GLAmazingTabBarController wiki!
+提供一种实现tabBar点击item动画思路
+在后续会提供多种动画样式
+欢迎添加
